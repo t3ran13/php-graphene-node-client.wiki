@@ -1,5 +1,7 @@
 ##Transfer
 
+
+```php
 $connector = new VizWSConnector();
 $chainName = $connector->getPlatform();
 /** @var CommandQueryData $tx */
@@ -36,3 +38,4 @@ $answer = $command->execute(
 );
 
 echo PHP_EOL . '<pre>' . print_r($answer, true) . '<pre>'; die; //FIXME delete it
+```
